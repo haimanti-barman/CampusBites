@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusBites — Discover Food Around LPU</title>
+  <link rel="icon" type="image/jpeg" href="images/campusbites-logo-3d.jpg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header id="navbar" class="navbar">
+    <div class="container nav-inner">
+      <button type="button" class="logo-btn" onclick="goToPage('home')">
+        <img src="images/campusbites-logo-3d.jpg" alt="CampusBites Logo" class="logo-img" />
+        <span class="logo-text">Campus<span>Bites</span></span>
+        <span class="badge-lpu">LPU</span>
+      </button>
+
+      <nav class="nav-links" id="nav-links">
+        <button type="button" class="nav-btn active" data-page="home" onclick="goToPage('home')">Home</button>
+        <button type="button" class="nav-btn" data-page="explore" onclick="goToPage('explore')">Explore Stalls</button>
+        <button type="button" class="nav-btn" data-page="reviews" onclick="goToPage('reviews')">Reviews</button>
+        <button type="button" class="nav-btn" data-page="favorites" onclick="goToPage('favorites')">
+          Favorites (<span id="fav-count">0</span>)
+        </button>
+        <button type="button" class="nav-btn btn-admin" data-page="admin" onclick="goToPage('admin')">Admin</button>
+      </nav>
+
+      <button type="button" class="menu-toggle" onclick="toggleMobileMenu()">☰</button>
+    </div>
+  </header>
+
+  <!-- Main Page Content  -->
+  <main id="app"></main>
+
+  <!-- Modal Popup Box -->
+  <div id="modal-bg" class="modal-bg hidden" onclick="closeModalOnBg(event)">
+    <div id="modal-box" class="modal-box"></div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="images/campusbites-logo-3d.jpg" alt="Logo" class="logo-img" />
+          <strong>CampusBites LPU</strong>
+        </div>
+        <p class="muted">Discover 100% pure-veg LPU campus outlets, browse rupee menus, and read honest student reviews.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <button type="button" onclick="goToPage('home')">Home</button>
+        <button type="button" onclick="goToPage('explore')">Explore Stalls</button>
+        <button type="button" onclick="goToPage('reviews')">Student Reviews</button>
+        <button type="button" onclick="goToPage('favorites')">Saved Favorites</button>
+      </div>
+      <div>
+        <h4>LPU Campus Zones</h4>
+        <p>Uni Mall Food Court</p>
+        <p>Block 41 &amp; Indoor Stadium</p>
+        <p>Uni Centre (Block 15)</p>
+        <p>BH-1 to BH-6 &amp; Block 56</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      © 2026 CampusBites — Lovely Professional University, Phagwara.
+    </div>
+  </footer>
+
+  <script src="images.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
